@@ -6,7 +6,7 @@ Projet Java développé avec **NetBeans**, conservé dans le dépôt `MyRepo`.
 
 ## Présentation
 
-**JeuTP** est un projet de jeu réalisé dans le cadre d'un travail pratique (description précise à compléter).
+**JeuTP** est un projet de jeu réalisé dans le cadre d'un travail pratique (description précise à compléter)
 
 ## Prérequis
 
